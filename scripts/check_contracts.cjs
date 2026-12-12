@@ -18,18 +18,18 @@ const data=JSON.parse(fs.readFileSync('contracts/curated.json','utf8'));
   console.log('HOME '+viewport.width+' '+JSON.stringify(await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}))));
   await page.locator('a[href="contracts/"]').click();
   await page.waitForURL('**/contracts/');
-  assert.equal(await page.locator('.record:visible').count(),20);
-  assert.equal(await page.locator('.market-filter').count(),14);
+  assert.equal(await page.locator('.record:visible').count(),data.rows.length);
+  assert.equal(await page.locator('.market-filter').count(),data.themes.length);
   await page.locator('#query').fill('research ship');
   assert.equal(await page.locator('.record:visible').count(),1);
   await page.locator('#query').fill('');
   await page.locator('#evidence').selectOption('api');
-  assert.equal(await page.locator('.record:visible').count(),11);
+  assert.equal(await page.locator('.record:visible').count(),data.rows.filter(r=>r.evidence==='Official OCDS API').length);
   await page.locator('#evidence').selectOption('full');
-  assert.equal(await page.locator('.record:visible').count(),3);
+  assert.equal(await page.locator('.record:visible').count(),data.rows.filter(r=>r.evidence.startsWith('Full')).length);
   await page.locator('#evidence').selectOption('');
   await page.locator('#awards').check();
-  assert.equal(await page.locator('.record:visible').count(),17);
+  assert.equal(await page.locator('.record:visible').count(),data.rows.filter(r=>!r.basis.startsWith('Estimated')).length);
   await page.locator('#awards').uncheck();
   for(const t of data.themes){
    await page.locator('.market-filter').filter({hasText:'See supporting records'}).nth(data.themes.indexOf(t)).click();
@@ -47,7 +47,7 @@ const data=JSON.parse(fs.readFileSync('contracts/curated.json','utf8'));
   await page.locator('footer a[href="../"]').click();
   await page.waitForURL('http://127.0.0.1:8000/');
   await page.close();
-  console.log('PASS viewport '+viewport.width+': navigation, 20 rows, search, evidence, estimated exclusion, all 14 market filters, export, no horizontal overflow, return navigation');
+  console.log('PASS viewport '+viewport.width+': navigation, '+data.rows.length+' rows, search, evidence, estimated exclusion, all '+data.themes.length+' market filters, export, no horizontal overflow, return navigation');
  }
  assert.deepEqual(errors,[]);
  }finally{await browser.close()}

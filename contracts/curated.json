@@ -1,0 +1,154 @@
+{
+  "as_of": "2026-12-12",
+  "rows": [
+    {
+      "market": "Cemetery & crematorium",
+      "buyer": "South Ayrshire Council",
+      "supplier": "GSS NI t/a PlotBox",
+      "amount": 147218,
+      "basis": "Awarded value, ex VAT",
+      "date": "2026-02-24",
+      "end": null,
+      "method": "G-Cloud 14; one tender",
+      "evidence": "Full notice",
+      "source": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=FEB550572",
+      "need": "Cemetery and crematorium software"
+    },
+    {
+      "market": "Cemetery & crematorium",
+      "buyer": "Bath and North East Somerset Council",
+      "supplier": "PlotBox",
+      "amount": 57000,
+      "basis": "Awarded value; VAT basis not confirmed",
+      "date": "2023-07-18",
+      "end": "2027-08-15",
+      "method": "G-Cloud 13",
+      "evidence": "Register indexed",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=4f06d30a-7125-ee11-8123-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21",
+      "need": "Cemetery and crematorium software; estimated total £76,000 including extension scope"
+    },
+    {
+      "market": "Cemetery & crematorium",
+      "buyer": "Torridge District Council",
+      "supplier": "GSS NI t/a PlotBox",
+      "amount": 33702,
+      "basis": "Estimated total, NOT award amount",
+      "date": "2026-05-27",
+      "end": "2027-01-27",
+      "method": "RFQ",
+      "evidence": "Register indexed",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=f5b5e5a9-7f5a-f111-813c-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21",
+      "need": "Cemetery mapping and plotting; awarded amount not set"
+    },
+    {
+      "market": "Cemetery & crematorium",
+      "buyer": "New Forest District Council",
+      "supplier": "Edge IT Systems Ltd",
+      "amount": 15000,
+      "basis": "Estimated total, NOT award amount",
+      "date": "2026-04-10",
+      "end": "2031-04-14",
+      "method": "RFQ",
+      "evidence": "Register indexed",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=6eba7925-55ee-f111-8142-6045bdf14b1f",
+      "need": "Cemetery and crematorium management system; awarded amount not set"
+    },
+    {
+      "market": "Tree management",
+      "buyer": "Leicester City Council",
+      "supplier": "RA Information Systems",
+      "amount": 93450,
+      "basis": "Contract value, ex VAT",
+      "date": "2025-11-14",
+      "end": "2029-01-31",
+      "method": "Below-threshold open competition; optional extension to 2031",
+      "evidence": "Full notice",
+      "source": "https://www.find-tender.service.gov.uk/Notice/077216-2025",
+      "need": "Manage 189,000 council trees and 500+ tree protection orders and protected trees; initial term three years"
+    },
+    {
+      "market": "Playground inspection",
+      "buyer": "North Devon District Council",
+      "supplier": "The Play Inspection Company",
+      "amount": 11985,
+      "basis": "Awarded value; VAT basis not confirmed",
+      "date": "2023-02-07",
+      "end": "2028-02-07",
+      "method": "Fewer than three quotes; both extensions taken",
+      "evidence": "Full register",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=8df0cb50-7b96-ed11-811c-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21",
+      "need": "Playground inspection software"
+    },
+    {
+      "market": "Building safety cases",
+      "buyer": "Luton Council",
+      "supplier": "RiskFlag Ltd",
+      "amount": 55590,
+      "basis": "Awarded value; VAT basis not confirmed",
+      "date": "2026-09-17",
+      "end": "2029-09-30",
+      "method": "Framework / RFQ; optional extension",
+      "evidence": "Register indexed",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=d966d2bd-f7a5-f111-813c-005056b64545",
+      "need": "Digitize high-rise building safety records and manage safety reports"
+    },
+    {
+      "market": "Building safety levy",
+      "buyer": "South Kesteven District Council",
+      "supplier": "Idox Software Ltd",
+      "amount": 127103.86,
+      "basis": "Estimated total, NOT award amount",
+      "date": "2026-09-23",
+      "end": "2029-10-29",
+      "method": "RFQ",
+      "evidence": "Register indexed",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=1d9dc378-1cb7-f111-813c-005056b64545&p=527b4bbd-5c58-e511-80ef-000c29c9ba21",
+      "need": "Software for Building Safety Levy administration; awarded amount not set"
+    },
+    {
+      "market": "Allotment management",
+      "buyer": "Bournemouth Christchurch and Poole Council",
+      "supplier": "Not independently confirmed",
+      "amount": 3025,
+      "basis": "Awarded value; VAT basis not confirmed",
+      "date": "2023-07-07",
+      "end": "2026-09-30",
+      "method": "RFQ",
+      "evidence": "Register indexed",
+      "source": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=cf70bb4c-d91c-ee11-8123-005056b64545&p=696a9836-1895-e511-8105-000c29c9ba21",
+      "need": "Cloud-hosted allotment system for 500+ plots in Poole"
+    }
+  ],
+  "themes": [
+    {
+      "market": "Cemetery & crematorium",
+      "idea": "Historical burial records and map reconciliation",
+      "test": "Investigate whether importing paper records and GIS data into incumbent systems is costly. Multiple buying councils and two named suppliers are not proof of an unmet gap."
+    },
+    {
+      "market": "Tree management",
+      "idea": "Field notes into structured inspection records",
+      "test": "Test with arborists whether photo and voice capture saves administrative time. Existing systems and safety-critical inspection duties constrain automation."
+    },
+    {
+      "market": "Playground inspection",
+      "idea": "Voice-to-inspection draft reports",
+      "test": "Ask inspectors which reporting steps are repetitive; keep human verification of safety findings. One buyer in this sample is weak demand evidence."
+    },
+    {
+      "market": "Building safety cases",
+      "idea": "Document evidence indexing and change tracking",
+      "test": "Test with building safety professionals; never automate compliance decisions. One buyer in this sample."
+    },
+    {
+      "market": "Building safety levy",
+      "idea": "Audit-ready evidence collection",
+      "test": "Check the current statutory workflow and integrations; an estimated contract value is not a confirmed award."
+    },
+    {
+      "market": "Allotment management",
+      "idea": "Waiting lists and plot records",
+      "test": "Check how councils handle tenant updates and whether low annual budgets can support a viable product. The example contract ended in September 2026."
+    }
+  ]
+}

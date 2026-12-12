@@ -1,0 +1,22 @@
+name: Contracts preview browser QA v4
+on:
+  push:
+    branches: [research/public-contracts]
+    paths: ['.github/workflows/contracts-preview-qa.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install browser test driver
+        run: npm install --no-save --no-package-lock playwright
+      - name: Run preview checks
+        run: |
+          git show e528e63286e7c733e81dc39b6f817a1451344d24:contracts/index.html > contracts/baseline.html
+          python3 -m http.server 8000 > /tmp/hidden-markets-server.log 2>&1 &
+          node scripts/check_contracts.cjs

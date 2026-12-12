@@ -1,0 +1,66 @@
+name: Historical contracts discovery (bounded 12 weeks)
+on:
+  push:
+    branches: [research/public-contracts]
+    paths: ['.github/workflows/contracts-history.yml']
+permissions:
+  contents: read
+concurrency:
+  group: contracts-history-research
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        window:
+          - {id: '2026-09-12', from: '2026-09-12T00:00:00', to: '2026-09-18T23:59:59'}
+          - {id: '2026-09-19', from: '2026-09-19T00:00:00', to: '2026-09-25T23:59:59'}
+          - {id: '2026-09-26', from: '2026-09-26T00:00:00', to: '2026-10-02T23:59:59'}
+          - {id: '2026-10-03', from: '2026-10-03T00:00:00', to: '2026-10-09T23:59:59'}
+          - {id: '2026-10-10', from: '2026-10-10T00:00:00', to: '2026-10-16T23:59:59'}
+          - {id: '2026-10-17', from: '2026-10-17T00:00:00', to: '2026-10-23T23:59:59'}
+          - {id: '2026-10-24', from: '2026-10-24T00:00:00', to: '2026-10-30T23:59:59'}
+          - {id: '2026-10-31', from: '2026-10-31T00:00:00', to: '2026-11-06T23:59:59'}
+          - {id: '2026-11-07', from: '2026-11-07T00:00:00', to: '2026-11-13T23:59:59'}
+          - {id: '2026-11-14', from: '2026-11-14T00:00:00', to: '2026-11-20T23:59:59'}
+          - {id: '2026-11-21', from: '2026-11-21T00:00:00', to: '2026-11-27T23:59:59'}
+          - {id: '2026-11-28', from: '2026-11-28T00:00:00', to: '2026-12-04T23:59:59'}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect one bounded window
+        env:
+          WINDOW_FROM: ${{ matrix.window.from }}
+          WINDOW_TO: ${{ matrix.window.to }}
+        run: python3 scripts/collect_contracts.py --from-date "$WINDOW_FROM" --to-date "$WINDOW_TO" --max-pages 50
+      - name: Preserve separate research outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: contracts-${{ matrix.window.id }}
+          path: research-output/
+          if-no-files-found: error
+          retention-days: 30
+  review:
+    if: always()
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: contracts-*
+          path: history-input
+      - name: Generate review queue (not a publication)
+        run: python3 scripts/review_history.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contracts-history-review
+          path: history-review/
+          if-no-files-found: error
+          retention-days: 30

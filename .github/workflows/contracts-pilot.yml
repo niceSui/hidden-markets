@@ -1,4 +1,4 @@
-name: Public contracts research pilot
+name: Public contracts research pilot v2
 on:
   push:
     branches: [research/public-contracts]

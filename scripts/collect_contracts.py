@@ -10,15 +10,16 @@ GROUPS = {
  "drainage": r"gully|gullies|drainage|flood risk",
  "playground-inspection": r"playground|play area",
  "building-safety": r"building safety|fire safety|asbestos",
- "social-care": r"social care|social work|case management",
+ "social-care": r"social care|social work|childrens services|children.s services",
+ "legal-case-management": r"legal (?:and hr )?case management|legal services case management",
  "voice-documentation": r"transcri|ambient voice|dictation|speech recognition",
  "museum-collections": r"museum|collections management|archive management",
  "waste-management": r"waste collection|waste management|recycling",
  "housing-inspection": r"housing inspection|housing management|property inspection",
  "parking": r"parking|traffic enforcement",
- "licensing": r"licensing|street naming|address management",
- "school-operations": r"school meal|school transport|holiday activity",
- "asset-inspection": r"asset management|asset inspection|fleet management",
+ "regulatory-licensing": r"licensing management|licensing system|licensing software|street naming|address management",
+ "school-operations": r"school meal|school transport|send transport|holiday activity",
+ "asset-inspection": r"asset management|asset inspection|fleet management|vehicle fuel management",
 }
 SOFTWARE = re.compile(r"\b(software|saas|platform|system|application|digital|database|licen[cs]e|subscription|transcription)\b", re.I)
 def clean(x):
@@ -41,8 +42,8 @@ def parse(r):
     cpv = codes(t)
     if not (SOFTWARE.search(title) or any(c.startswith(("48","7226","7221")) for c in cpv)): return []
     # Conservative, explicit text matches; these are leads, not verified market taxonomy.
-    groups = [g for g,p in GROUPS.items() if re.search(p, title+" "+desc[:3000], re.I)]
-    if not groups: return []
+    groups = [g for g,p in GROUPS.items() if re.search(p, title, re.I)]
+    # Retain unclassified software candidates: known niches are not the discovery universe.
     rid, ocid = str(r.get("id","")), str(r.get("ocid",""))
     if not re.fullmatch(r"\d{6}-\d{4}",rid) or not ocid: return []
     parties = {str(p.get("id")):p for p in r.get("parties") or []}
@@ -87,7 +88,13 @@ def self_test():
     assert not parse(r)
     r["awards"][0]["value"]["currency"]="GBP";r["tender"]["title"]="Cemetery landscaping"
     assert not parse(r)
-    print("self-test passed: signed vs award, duplicate, pending, currency and non-software exclusions")
+    r["tender"]["title"]="Legal Case Management System"
+    assert parse(r)[0]["market_hints"]==["legal-case-management"]
+    r["tender"]["title"]="OpenHR subscription"
+    assert parse(r)[0]["market_hints"]==[]
+    r["tender"]["title"]="Unknown specialist software"
+    assert parse(r) and parse(r)[0]["market_hints"]==[]
+    print("self-test passed: signed vs award, duplicate, pending, currency, non-software and false-category exclusions; retain unknown niches")
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--self-test",action="store_true")
@@ -128,7 +135,7 @@ def main():
     for g in GROUPS:
         subset=[r for r in candidates if g in r["market_hints"]]
         if subset:groups[g]={"candidate_records":len(subset),"distinct_reported_buyer_names":len({r["buyer"].casefold().strip() for r in subset})}
-    summary=dict(source=BASE,from_date=args.from_date,to_date=args.to_date,time_filter="source update time; timezone not independently verified",retrieved_at=dt.datetime.now(dt.timezone.utc).isoformat(),pages=pages,unique_release_count=len(seen_releases),pagination_exhausted=exhausted,error=error,candidate_count=len(candidates),stage_counts=dict(collections.Counter(r["stage"] for r in candidates)),market_hints=groups,limitations=["Only a bounded source-update window; not complete market coverage.","Rule-matched candidates need notice review; award is not payment, amounts not VAT-normalized.","Buyer names are not canonical organization identifiers; overlapping market hints and cross-process duplicate risk remain.","No personal contact details copied."])
+    summary=dict(source=BASE,from_date=args.from_date,to_date=args.to_date,time_filter="source update time; timezone not independently verified",retrieved_at=dt.datetime.now(dt.timezone.utc).isoformat(),pages=pages,unique_release_count=len(seen_releases),pagination_exhausted=exhausted,error=error,candidate_count=len(candidates),unclassified_count=sum(not r["market_hints"] for r in candidates),stage_counts=dict(collections.Counter(r["stage"] for r in candidates)),market_hints=groups,limitations=["Only a bounded source-update window; not complete market coverage.","Software-like titles or CPV match are broad candidates, including false positives. Market hints use title only; unclassified records retained. Award is not payment, amounts not VAT-normalized.","Buyer names are not canonical organization identifiers; overlapping market hints and cross-process duplicate risk remain.","No personal contact details copied."])
     for name,obj in [("summary.json",summary),("candidates.json",candidates)]:
         (out/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in summary.items() if k!="pages"},ensure_ascii=False),flush=True)

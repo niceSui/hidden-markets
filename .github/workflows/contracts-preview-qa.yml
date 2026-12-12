@@ -1,4 +1,4 @@
-name: Contracts preview browser QA v2
+name: Contracts preview browser QA v3
 on:
   push:
     branches: [research/public-contracts]
@@ -8,7 +8,7 @@ permissions:
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
         with:

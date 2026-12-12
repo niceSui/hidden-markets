@@ -426,13 +426,193 @@
       "release_date": "2026-09-23T09:22:54+01:00",
       "run_id": 48949415479,
       "artifact_id": 16605004982
+    },
+    {
+      "market": "Frontline casework documentation",
+      "buyer": "North Lincolnshire Council",
+      "supplier": "Beam Up Ltd",
+      "amount": 414000,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2025-09-08",
+      "end": null,
+      "method": "Award procedure without prior publication of a call for competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/106980-2026",
+      "need": "AI meeting transcription and case note creation tool; signed in September 2025, notice updated in November 2026",
+      "ocid": "ocds-h6vhtk-07b940",
+      "record_id": "106980-2026-1",
+      "release_id": "106980-2026",
+      "release_date": "2026-11-11T10:24:41Z",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Cemetery & crematorium",
+      "buyer": "London Borough of Waltham Forest",
+      "supplier": "GSS (NI) Ltd",
+      "amount": 131291.49,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-11-13",
+      "end": "2031-11-15",
+      "method": "Below threshold - limited competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/107910-2026",
+      "need": "Chingford Crematorium & Cemetery management System",
+      "ocid": "ocds-h6vhtk-07bb69",
+      "record_id": "1",
+      "release_id": "107910-2026",
+      "release_date": "2026-11-13T11:21:15Z",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Cemetery & crematorium",
+      "buyer": "Torfaen County Borough Council",
+      "supplier": "GSS (NI) Ltd (t/a PlotBox)",
+      "amount": 44123,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-05-01",
+      "end": "2029-05-30",
+      "method": "Below threshold - limited competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/096304-2026",
+      "need": "T.4614-QQ Cemetery Management System",
+      "ocid": "ocds-h6vhtk-078612",
+      "record_id": "1",
+      "release_id": "096304-2026",
+      "release_date": "2026-10-12T17:25:53+01:00",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Building safety levy",
+      "buyer": "Fareham Borough Council",
+      "supplier": "Resolution Data Management Limited",
+      "amount": 29395,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-09-15",
+      "end": null,
+      "method": "Award procedure without prior publication of a call for competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/093263-2026",
+      "need": "Building Safety Levy Software",
+      "ocid": "ocds-h6vhtk-077f89",
+      "record_id": "093263-2026-FBC 2026/1239-1",
+      "release_id": "093263-2026",
+      "release_date": "2026-10-02T11:50:43+01:00",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Committee management",
+      "buyer": "Chesterfield Borough Council",
+      "supplier": "Civica UK Ltd",
+      "amount": 56025,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-10-01",
+      "end": null,
+      "method": "Award procedure without prior publication of a call for competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/107481-2026",
+      "need": "Committee and Democratic Services Management Software",
+      "ocid": "ocds-h6vhtk-07ba61",
+      "record_id": "107481-2026-1",
+      "release_id": "107481-2026",
+      "release_date": "2026-11-12T11:39:25Z",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Committee management",
+      "buyer": "Tees Valley Combined Authority",
+      "supplier": "Qualigraf UK Ltd",
+      "amount": 75000,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-11-20",
+      "end": "2028-11-29",
+      "method": "Below threshold - limited competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/111169-2026",
+      "need": "TVCA-PROC-0805 - Committee Management System",
+      "ocid": "ocds-h6vhtk-07bd46",
+      "record_id": "1",
+      "release_id": "111169-2026",
+      "release_date": "2026-11-24T13:13:07Z",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Legal case management",
+      "buyer": "Dudley Metropolitan Borough Council",
+      "supplier": "Iken Business Ltd",
+      "amount": 94542,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-10-07",
+      "end": null,
+      "method": "Award procedure without prior publication of a call for competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/095151-2026",
+      "need": "A Legal Case Management System",
+      "ocid": "ocds-h6vhtk-0783a0",
+      "record_id": "095151-2026-1",
+      "release_id": "095151-2026",
+      "release_date": "2026-10-08T12:11:17+01:00",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "College finance systems",
+      "buyer": "East Lancashire Learning Group",
+      "supplier": "ION INDUSTRIES LTD",
+      "amount": 192718,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-11-17",
+      "end": "2030-03-31",
+      "method": "Award under framework",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/109412-2026",
+      "need": "New Finance System",
+      "ocid": "ocds-h6vhtk-07b2a6",
+      "record_id": "1",
+      "release_id": "109412-2026",
+      "release_date": "2026-11-18T16:05:25Z",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
+    },
+    {
+      "market": "Venue booking",
+      "buyer": "Chelmsford City Council",
+      "supplier": "SPEKTRIX LIMITED",
+      "amount": 250000,
+      "basis": "Signed contract value; VAT basis not normalized",
+      "stage": "signed_contract",
+      "date": "2026-08-03",
+      "end": null,
+      "method": "Award procedure without prior publication of a call for competition",
+      "evidence": "Official OCDS API",
+      "source": "https://www.find-tender.service.gov.uk/Notice/088824-2026",
+      "need": "Theatre Booking & Ticketing System",
+      "ocid": "ocds-h6vhtk-0775b8",
+      "record_id": "088824-2026-1",
+      "release_id": "088824-2026",
+      "release_date": "2026-09-18T15:42:53+01:00",
+      "run_id": 48949415479,
+      "artifact_id": 16606048358
     }
   ],
   "themes": [
     {
       "market": "Cemetery & crematorium",
       "idea": "Historical burial records and map reconciliation",
-      "test": "Investigate whether importing paper records and GIS data into incumbent systems is costly. Multiple buying councils and two named suppliers are not proof of an unmet gap.",
+      "test": "Six buyer names in this selected sample, four award/contract amounts and two estimates. Several use GSS/PlotBox. Investigate difficult historical record reconciliation, not a generic cemetery management replacement.",
       "competition": {
         "market": "Cemetery & crematorium",
         "product": "PlotBox",
@@ -443,6 +623,46 @@
         "assessment": "High overlap; market demand evidence, not an unoccupied niche.",
         "reviewed_on": "2026-12-12"
       }
+    },
+    {
+      "market": "Research ship retail & stock",
+      "idea": "Offline-first ship inventory reconciliation",
+      "test": "A research institution procured onboard retail, stock and payment functionality. Investigate intermittent connectivity and inventory reconciliation with operators; software/hardware split not established."
+    },
+    {
+      "market": "Frontline casework documentation",
+      "idea": "Domain-specific case-note drafting",
+      "test": "Two signed API records from distinct councils and the same supplier, Beam. The £414,000 contract was signed in 2025, not newly in 2026. Validate an underserved workflow under consent, access control and human review; no autonomous case decisions.",
+      "competition": {
+        "market": "Frontline casework documentation",
+        "product": "Beam Notes",
+        "existing": "Beam advertises case-note drafting in custom templates. A separate Luton notice describes social-care casework use; its full notice could not be reopened independently in this review.",
+        "validation": "Validate an underserved documentation workflow, not a generic recorder. Measure correction effort and factual omissions under consent, retention, access-control and safeguarding requirements. No autonomous case decisions.",
+        "source": "https://beam.org/en-us/product/notes",
+        "secondary_source": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC684900&catID=",
+        "assessment": "Two signed API records from different councils, same supplier; another Luton notice is indexed but not counted here.",
+        "reviewed_on": "2026-12-12"
+      }
+    },
+    {
+      "market": "Committee management",
+      "idea": "Evidence-linked minutes and agenda workflows",
+      "test": "Two buyers contracted with different suppliers. Civica already provides agenda, minutes and decision management. Test a narrow, human-reviewed workflow for tracing decisions to supporting papers; do not assume generic meeting summaries are missing.",
+      "competition": {
+        "market": "Committee management",
+        "product": "Civica Modern.Gov",
+        "existing": "Civica describes meeting and agenda management, document collation, minutes and registers of interests.",
+        "validation": "Compare an evidence-linked, reviewer-controlled decision-record workflow with existing products and interview committee clerks before building.",
+        "source": "https://www.civica.com/moderngov/",
+        "secondary_source": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/996401612281272",
+        "assessment": "Established category with two named suppliers in this sample. Product gap unverified.",
+        "reviewed_on": "2026-12-12"
+      }
+    },
+    {
+      "market": "Building safety levy",
+      "idea": "Audit-ready evidence collection",
+      "test": "Two councils contracted with different suppliers. The South Kesteven value matches a register estimate; count once. Investigate specific statutory reporting or integration issues, not a proven software gap."
     },
     {
       "market": "Tree management",
@@ -458,6 +678,11 @@
         "assessment": "Existing workflow established; incremental benefit untested.",
         "reviewed_on": "2026-12-12"
       }
+    },
+    {
+      "market": "Special educational needs transport",
+      "idea": "Planning support for specialist school transport",
+      "test": "Investigate scheduling changes and route exception handling with operators. Protect children's data and leave safety decisions to humans."
     },
     {
       "market": "Playground inspection",
@@ -480,11 +705,6 @@
       "test": "Test with building safety professionals; never automate compliance decisions. One buyer in this sample."
     },
     {
-      "market": "Building safety levy",
-      "idea": "Audit-ready evidence collection",
-      "test": "Cross-source review found a signed-contract value matching the register's estimate. Investigate current statutory workflow and integrations; do not double-count the sources."
-    },
-    {
       "market": "Allotment management",
       "idea": "Waiting lists and plot records",
       "test": "Check how councils handle tenant updates and whether low annual budgets can support a viable product. The example contract ended in September 2026."
@@ -492,7 +712,7 @@
     {
       "market": "Legal case management",
       "idea": "Case-file preparation for council legal teams",
-      "test": "Three councils, two named suppliers, noncompetitive procurement. One record is a 2022 contract updated in 2026; do not present it as a new 2026 win. Test a narrow, human-reviewed document workflow before pursuing a system replacement."
+      "test": "Four councils, two named suppliers, noncompetitive procurement. One signature is from 2022, updated in 2026. Test a narrow, human-reviewed document workflow rather than replacing the entire system."
     },
     {
       "market": "Public-sector audit",
@@ -512,17 +732,7 @@
     {
       "market": "College finance systems",
       "idea": "Finance reconciliation and reporting tools for colleges",
-      "test": "Three colleges chose three different suppliers using competitive flexible procedures; one signed contract and two active awards. Compare reconciliation and reporting already available before proposing any integration."
-    },
-    {
-      "market": "Research ship retail & stock",
-      "idea": "Offline-first ship inventory reconciliation",
-      "test": "A research institution procured onboard retail, stock and payment functionality. Investigate intermittent connectivity and inventory reconciliation with operators; software/hardware split not established."
-    },
-    {
-      "market": "Special educational needs transport",
-      "idea": "Planning support for specialist school transport",
-      "test": "Investigate scheduling changes and route exception handling with operators. Protect children's data and leave safety decisions to humans."
+      "test": "Four education buyers and three different suppliers; two signed contracts and two active awards. Three used competitive flexible procedures and one a framework. Compare reporting and reconciliation features before building."
     },
     {
       "market": "Housing energy performance",
@@ -547,7 +757,7 @@
     {
       "market": "Venue booking",
       "idea": "Venue enquiries and availability workflows",
-      "test": "Rochdale and West Suffolk chose Artifax; West Suffolk's specific subscription modules are not established. Investigate enquiry intake and gaps in existing integrations; direct awards are not open sales opportunities.",
+      "test": "Three councils chose two suppliers; West Suffolk subscription modules are not established. Direct awards are not open sales opportunities. Check workflow overlap across venue and theatre products.",
       "competition": {
         "market": "Venue booking",
         "product": "Artifax",
@@ -555,22 +765,7 @@
         "validation": "Ask venue managers which requests or changes still require manual handling; compare against their existing system. Do not assume booking or availability is missing.",
         "source": "https://artifax.com/features/",
         "secondary_source": "https://artifax.com/sectors/local-government/",
-        "assessment": "Two buyer records for the same supplier; modules not all verified.",
-        "reviewed_on": "2026-12-12"
-      }
-    },
-    {
-      "market": "Frontline casework documentation",
-      "idea": "Domain-specific case-note drafting",
-      "test": "One signed API record in this sample; Luton also published a related procurement notice. Validate a narrow workflow with authorized staff using synthetic or appropriately consented data. No autonomous eligibility, housing or safeguarding decisions.",
-      "competition": {
-        "market": "Frontline casework documentation",
-        "product": "Beam Notes",
-        "existing": "Beam advertises case-note drafting in custom templates. A separate Luton notice describes social-care casework use; its full notice could not be reopened independently in this review.",
-        "validation": "Validate an underserved documentation workflow, not a generic recorder. Measure correction effort and factual omissions under consent, retention, access-control and safeguarding requirements. No autonomous case decisions.",
-        "source": "https://beam.org/en-us/product/notes",
-        "secondary_source": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC684900&catID=",
-        "assessment": "Signed Epping Forest API record plus separately indexed Luton demand; no second amount asserted.",
+        "assessment": "Three buyer records, two suppliers; not all modules verified.",
         "reviewed_on": "2026-12-12"
       }
     }
@@ -608,6 +803,21 @@
       "selected_additions": 4,
       "merged_cross_source_record": 1,
       "limitations": "Partial review of two completed historical windows; counts are release updates and candidates, not unique purchases. Full 12-week job not yet reviewed."
+    },
+    "historical_review": {
+      "run": "https://github.com/niceSui/hidden-markets/actions/runs/48949415479",
+      "artifact": "https://github.com/niceSui/hidden-markets/actions/runs/48949415479/artifacts/16606048358",
+      "complete_windows": 10,
+      "requested_windows": 12,
+      "complete_release_update_count": 23026,
+      "excluded_incomplete_windows": [
+        "2026-10-31",
+        "2026-11-28"
+      ],
+      "deduplicated_candidates": 1118,
+      "review_queue": 893,
+      "additional_selected_records": 9,
+      "limitations": "Two windows rate-limited and excluded; counts not unique purchases. Selected title and structured fields read from artifact. The original notice HTML for the nine records was inaccessible to the independent web reader. No payment/market-size/low-competition claim. Broad review queue is not exhaustive classification."
     }
   }
 }
